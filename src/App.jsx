@@ -2,7 +2,7 @@ import { Hero, CustomerReviews, Footer, PopularProducts, Services, SpecialOffer,
 import Nav from './components/Nav'
 
 const App = () => (
-  <main className="realtive">
+  <main className="relative">
     <Nav />
     <section className="xl:padding-l wide:padding-r padding-b"><Hero /></section>
     <section className="padding"><PopularProducts /></section>
